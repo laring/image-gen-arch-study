@@ -1,0 +1,63 @@
+# ==========================================
+# Model Weights & Checkpoints (Do NOT commit)
+# ==========================================
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.h5
+*.hdf5
+
+# ==========================================
+# Datasets, Caches & Run Outputs
+# ==========================================
+data/
+datasets/
+checkpoints/
+weights/
+models/
+hf_cache/
+.cache/
+outputs/
+runs/
+wandb/
+tensorboard/
+*.log
+
+# Track lightweight report figures under experiments/assets/
+!experiments/assets/
+!experiments/assets/**
+
+# ==========================================
+# Python & Notebooks
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+.conda/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ==========================================
+# IDE & OS Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
