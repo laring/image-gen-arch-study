@@ -16,7 +16,7 @@ Copy-Item logs/TEMPLATE_weekly_log.md logs/week_01.md
 
 ## 周报索引（边学边更新）
 
-- [ ] `week_01.md` — 阶段 1：DiT 源码精读与 `MiniDiT` 搭建
+- [ ] [week_01.md](./week_01.md) — 阶段 1：DiT 源码精读与 `MiniDiT` 搭建
 - [ ] `week_02.md` — 阶段 1：Flow Matching 推导与消融实验
 - [ ] `week_03.md` — 阶段 2：SD3/3.5 纯双流 MMDiT
 - [ ] `week_04.md` — 阶段 2：FLUX.1 混合架构与本地量化推理 Hook
